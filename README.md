@@ -1,129 +1,77 @@
-<div align="center">
-
-<!-- Animated Hacker Banner -->
-<img src="assets/hacker-banner.svg" alt="Hacker Banner" width="100%" />
-
-<br/>
-
-
-```console
-┌────────────────────────────────────────────────────────────────────────┐
-│ kiritocroft@github:~$ whoami                                           │
-│ Nabil Athaillah — Full‑Stack Developer (Indonesia)                     │
-│                                                                        │
-│ > Focus: Next.js, React, Node.js, TypeScript, Python                   │
-│ > Interests: Web architecture, scalable systems, maintainable code     │
-│ > Motto: "Code is read more often than it is written."                 │
-└────────────────────────────────────────────────────────────────────────┘
-```
-
-<!-- Profile Views -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kiritocroft&color=7000ff&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-</p>
-
-</div>
-
----
-
-## 🛠️ Tech Stack & Tools
-
-<div align="center">
-
-### 💻 Frontend
-![React](https://img.shields.io/badge/React-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-%23000000.svg?style=for-the-badge&logo=next.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-%2306B6D4.svg?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-### ⚙️ Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-%23000000.svg?style=for-the-badge&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-<br/>
-![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-%233FCF8E.svg?style=for-the-badge&logo=supabase&logoColor=white)
-
-### 🎮 Desktop, Systems & Game Dev
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Windows API](https://img.shields.io/badge/Windows_API-%230078D6.svg?style=for-the-badge&logo=windows&logoColor=white)
-![ImGui](https://img.shields.io/badge/ImGui-%2361DAFB.svg?style=for-the-badge&logo=opengl&logoColor=white)
-![DirectX](https://img.shields.io/badge/DirectX-%23000000.svg?style=for-the-badge&logo=microsoft&logoColor=white)
-
-### 🔧 DevOps & Tools
-![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=kiritocroft&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7000ff&icon_color=3b82f6&text_color=c9d1d9&count_private=true&include_all_commits=true" height="180" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-header-light.svg" />
+  <img src="assets/profile-header-dark.svg" alt="Muhammad Nabil Athaillah (@Kiritocroft)" width="100%" />
+</picture>
 
 <br/>
 
-| **🏆 Commit Streak** | **💻 Top Languages** |
-| :---: | :---: |
-| <img src="https://github-readme-streak-stats.herokuapp.com/?user=kiritocroft&theme=tokyonight&hide_border=true&background=0d1117&ring=7000ff&fire=3b82f6&currStreakLabel=3b82f6" height="160" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kiritocroft&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7000ff&langs_count=6" height="160" /> |
+I'm Nabil (Kazuto), a Software Engineering student based in Makassar, Indonesia. I build interactive web interfaces with TypeScript, React, Next.js, Three.js, and GSAP, and I spend my spare time exploring low-level C++ and Windows internals.
 
-</div>
+### Portfolio
 
----
+<a href="https://kazuto-portofolio.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-card-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/portfolio-card-light.svg" />
+    <img src="assets/portfolio-card-dark.svg" alt="Personal Portfolio: kazuto-portofolio.vercel.app" width="100%" />
+  </picture>
+</a>
 
-## 🚀 Featured Projects
-
-<div align="center">
-  <a href="https://kazuto-portofolio.vercel.app">
-    <img src="assets/portfolio-badge.svg" alt="Portfolio" height="80" />
-  </a>
-</div>
+Direct link: [kazuto-portofolio.vercel.app](https://kazuto-portofolio.vercel.app)
 
 ---
 
-## 🐍 Contribution Snake
+### Selected Projects
 
-<div align="center">
-  <a href="https://github.com/kiritocroft">
-    <img src="https://raw.githubusercontent.com/kiritocroft/kiritocroft/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
-  </a>
-  <br/>
-  <em>Generated by GitHub Actions — updated daily.</em>
-</div>
+<table>
+  <tr>
+    <td width="25%" valign="top">
+      <strong><a href="https://github.com/Kiritocroft/KazuArchive">KazuArchive</a></strong><br/><br/>
+      Interactive 13-game archive with multi-plane PNG character staging, per-game OST playback, and 6 theme-adaptive minigames.<br/><br/>
+      <code>Vite</code> <code>React</code> <code>GSAP</code> <code>Three.js</code>
+    </td>
+    <td width="25%" valign="top">
+      <strong><a href="https://github.com/Kiritocroft/Krono-watch">Krono-watch</a></strong><br/><br/>
+      3D mechanical watch atelier with a GLSL Flying Tourbillon engine, X-Ray inspection mode, and promo video.<br/><br/>
+      <code>TypeScript</code> <code>WebGL</code> <code>GLSL</code><br/>
+      <a href="https://kiritocroft.github.io/Krono-watch/">Live demo</a>
+    </td>
+    <td width="25%" valign="top">
+      <strong><a href="https://github.com/Kiritocroft/MyKisah">MyKisah</a></strong><br/><br/>
+      Interactive 3D character collection gallery with animated camera views and responsive cards.<br/><br/>
+      <code>Next.js 16</code> <code>Three.js</code> <code>Drei</code><br/>
+      <a href="https://mine-kisah.vercel.app/">Live demo</a>
+    </td>
+    <td width="25%" valign="top">
+      <strong><a href="https://github.com/Kiritocroft/heatmap-AP">heatmap-AP</a></strong><br/><br/>
+      Indoor WiFi signal propagation simulator calibrated for Aruba AP-315 and UniFi U6 Pro using FSPL attenuation.<br/><br/>
+      <code>Next.js 16</code> <code>TypeScript</code> <code>MySQL</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📬 Let's Connect
+### Stack
 
-<div align="center">
-  <a href="mailto:nabilathaillah33@gmail.com">
-    <img src="assets/contact-email.svg" alt="Email" height="70" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/nabil-athaillah">
-    <img src="assets/contact-linkedin.svg" alt="LinkedIn" height="70" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/kiritocroft">
-    <img src="assets/contact-github.svg" alt="GitHub" height="70" />
-  </a>
-</div>
+| Area | Tools |
+| :--- | :--- |
+| Frontend & Motion | `TypeScript`, `React`, `Next.js`, `Vite`, `Tailwind CSS`, `GSAP`, `Three.js`, `GLSL` |
+| Backend & Data | `Node.js`, `Express`, `Python`, `Laravel`, `MySQL`, `MongoDB`, `Supabase` |
+| Systems & Graphics | `C++`, `Windows API`, `DirectX`, `ImGui` |
+| Tooling | `Git`, `Docker`, `PairDraw`, `VS Code` |
 
 ---
 
-<div align="center">
+### Activity
 
-```console
-> echo "Thanks for stopping by! Keep coding & stay awesome. 🚀"
-Thanks for stopping by! Keep coding & stay awesome. 🚀
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kiritocroft/Kiritocroft/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kiritocroft/Kiritocroft/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/Kiritocroft/Kiritocroft/output/github-contribution-grid-snake-dark.svg" alt="Contribution graph animation" width="100%" />
+</picture>
 
-</div>
+---
+
+[Portfolio](https://kazuto-portofolio.vercel.app) · [GitHub](https://github.com/Kiritocroft) · [LinkedIn](https://linkedin.com/in/nabil-athaillah) · [Email](mailto:nabilathaillah33@gmail.com)
