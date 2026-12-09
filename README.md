@@ -6,11 +6,11 @@
 
 ### Portfolio
 
-<a href="https://kazuto-portofolio.vercel.app">
+<a href="https://kazuto.tech">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-card-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/portfolio-card-light.svg" />
-    <img src="assets/portfolio-card-dark.svg" alt="Personal Portfolio: kazuto-portofolio.vercel.app" width="100%" />
+    <img src="assets/portfolio-card-dark.svg" alt="Personal Portfolio: kazuto.tech" width="100%" />
   </picture>
 </a>
 
@@ -70,7 +70,7 @@
 ### Links
 
 <p align="center">
-  <a href="https://kazuto-portofolio.vercel.app">
+  <a href="https://kazuto.tech">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/link-portfolio-light.svg" />

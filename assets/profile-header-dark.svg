@@ -34,5 +34,5 @@
 
   <!-- Bottom Coordinate Strip -->
   <text x="36" y="173" fill="#768390" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.4">TYPESCRIPT · REACT · NEXT.JS · THREE.JS · GSAP · C++</text>
-  <text x="864" y="173" text-anchor="end" fill="#E8C67A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">kazuto-portofolio.vercel.app</text>
+  <text x="864" y="173" text-anchor="end" fill="#E8C67A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">kazuto.tech</text>
 </svg>
