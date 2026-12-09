@@ -1,16 +1,16 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile-header-light.svg" />
-  <img src="assets/profile-header-dark.svg" alt="Muhammad Nabil Athaillah (@Kiritocroft)" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-header-light.svg?v=2" />
+  <img src="assets/profile-header-dark.svg?v=2" alt="Muhammad Nabil Athaillah (@Kiritocroft)" width="100%" />
 </picture>
 
 ### Portfolio
 
 <a href="https://kazuto.tech">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-card-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/portfolio-card-light.svg" />
-    <img src="assets/portfolio-card-dark.svg" alt="Personal Portfolio: kazuto.tech" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-card-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/portfolio-card-light.svg?v=2" />
+    <img src="assets/portfolio-card-dark.svg?v=2" alt="Personal Portfolio: kazuto.tech" width="100%" />
   </picture>
 </a>
 
@@ -72,9 +72,9 @@
 <p align="center">
   <a href="https://kazuto.tech">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/link-portfolio-light.svg" />
-      <img src="assets/link-portfolio-dark.svg" alt="Portfolio" width="24%" />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/link-portfolio-light.svg?v=2" />
+      <img src="assets/link-portfolio-dark.svg?v=2" alt="Portfolio" width="24%" />
     </picture>
   </a>
   <a href="https://github.com/Kiritocroft">
